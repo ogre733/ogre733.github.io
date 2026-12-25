@@ -1,0 +1,29 @@
+type = "about"
+title = "Biography"
+
+[profile]
+research_interests = [
+  "heterogeneous catalysis",
+  "plasma catalysis",
+  "CO2 valorisation"
+]
+
+[[sections]]
+id = "Biography"
+type = "markdown"
+source = "bio.md"
+title = "Biography"
+
+[[sections]]
+id = "featured_publications"
+type = "publications"
+title = "publications"
+filter = "selected"
+limit = 5
+
+[[sections]]
+id = "news"
+type = "list"
+title = "news"
+source = "news.toml"
+

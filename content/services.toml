@@ -1,0 +1,21 @@
+type = "card"
+title = "External positions"
+description = "??Professional services and community involvement."
+
+[[items]]
+title = "Reviewer"
+subtitle = "Journal Name"
+date = "2024"
+content = "Reviewed papers for Fuel、J. Environ. Chem. Eng.、Res. Chem. Intermed."
+
+[[items]]
+title = "Member"
+subtitle = "Associate Member of Royal Society of Chemistry (RSC)"
+date = "2024"
+content = "Reviewed papers for..."
+
+[[items]]
+title = "Reviewer"
+subtitle = "Journal Name"
+date = "2024"
+content = "Reviewed papers for..."

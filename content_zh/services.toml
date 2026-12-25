@@ -1,0 +1,27 @@
+type = "card"
+title = "学术兼职"
+description = "专业服务与社区参与。"
+
+[[items]]
+title = "审稿人"
+subtitle = "Fuel、J. Environ. Chem. Eng.、Res. Chem. Intermed.等国际期刊审稿人"
+date = " "
+content = " "
+
+[[items]]
+title = "成员"
+subtitle = "中国化工学会会员，英国皇家化学会初级会员"
+date = " "
+content = " "
+
+[[items]]
+title = "评审专家"
+subtitle = "山东省科技专家库入库专家"
+date = " "
+content = " "
+
+[[items]]
+title = "评审专家"
+subtitle = "CNKI评审专家库专家"
+date = " "
+content = " "
